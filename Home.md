@@ -109,7 +109,7 @@
 
      it('should have a description of "testing"', function() {
        deferred.resolve('testing');
-       $scope.$apply();
+       $scope.$apply(); // runs a digest cycle to trigger promise resolution
        expect(vm.description).toBe('testing');
      });
    });
