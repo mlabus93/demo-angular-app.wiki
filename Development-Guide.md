@@ -36,7 +36,9 @@
        activate();
 
        function activate() {
-         vm.description = HomeSvc.setDesc();
+         HomeSvc.setDesc().then(function(data) {
+           vm.description = data;
+         }
        }
      }
    })();
