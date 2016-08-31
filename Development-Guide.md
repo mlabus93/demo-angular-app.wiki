@@ -1,5 +1,3 @@
-#Development Guide
-
 ## Feature Development
 
 - Create feature folder in modules folder.
